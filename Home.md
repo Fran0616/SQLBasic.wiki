@@ -26,3 +26,14 @@ FROM cars
 WHERE color = 'blue'
 AND year > 2014;
 ```
+
+AS Clause
+=
+Table and column can be aliased using the AS clause. This allow table and column to be specifically renamed in the returned clause. This allows column to be specifically renamed in the result set. The given query will return the result set with column for name renamed to movie_title.
+```
+SELECT name AS 'movie_title' 
+FROM movies; 
+```
+
+
+
