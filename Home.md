@@ -1,5 +1,6 @@
 Welcome to the SQLBasic wiki!
-More ofthe cheat sheet can be found [here](https://www.codecademy.com/learn/learn-sql/modules/learn-sql-queries/cheatsheet)
+
+More of the cheat sheet can be found [here](https://www.codecademy.com/learn/learn-sql/modules/learn-sql-queries/cheatsheet)
 
 Data Manipulation Language DML
 =
