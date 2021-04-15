@@ -51,7 +51,7 @@ WHERE year BETWEEN 1980 ADN 1990;
 
 Solmaris Condominium Group – Exercises  
 =
-This file can be located [here](https://github.com/Fran0616/SQLBasic/blob/main/SQLExamPractice.accdb)
+This file is on blackboard
 
 1. List the owner number, last name, and first name of every condo owner (Owner)
 ```
