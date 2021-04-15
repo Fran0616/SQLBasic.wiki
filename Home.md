@@ -2,6 +2,8 @@ Welcome to the SQLBasic wiki!
 
 Data Manipulation Language DML
 =
+
+
 SELECT Statement
 =
 The SELECT statement return column from the provided table in the result set. The given query will fetch all column and records (rows) from the movie table 
