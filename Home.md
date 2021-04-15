@@ -17,3 +17,12 @@ SELECT title
 FROM library
 WHERE pub_year = 2018;
 ```
+AND Operator 
+=
+The AND operator allows multiple condition to be combined. Records must match both conditions that are joined AND to be included in the result set. The given query will will match any car that is blue and made after 2014. 
+```
+SELECT model 
+FROM cars
+WHERE color = 'blue'
+AND year > 2014;
+```
